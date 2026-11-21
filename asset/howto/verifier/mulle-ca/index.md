@@ -20,7 +20,7 @@ mulle-sde api cat CAAnimationSequence
 
 ## Local references
 
-- Overview and semantics: `README.md`, `asset/dox/TOC.md`
+- Overview and semantics: `README.md`, `asset/dox/api/toc/index.md`
 - Public diagnostics and storage: `src/CAAnimation.h`, `src/CABasicAnimation.h`, `src/CAPathAnimation.h`, `src/CAAnimator.h`, `src/CAAnimationGroup.h`, `src/CAAnimationSequence.h`, `src/CAAnimationStorage.h`, `src/CALayer.h`
 - Implicit-animation rules: `src/CATransaction.h`, `src/CAImplicitlyAnimatableObject.h`
 - Debug bit definitions used by startup tracing: `src/CAAnimation+DebugPrivate.h`, `src/CALayer+DebugPrivate.h`

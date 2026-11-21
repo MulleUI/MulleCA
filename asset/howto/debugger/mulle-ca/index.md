@@ -17,7 +17,7 @@ mulle-sde code search CALayer
 
 ## Local references
 
-- Overview and library-level semantics: `README.md`, `asset/dox/TOC.md`
+- Overview and library-level semantics: `README.md`, `asset/dox/api/toc/index.md`
 - Explicit animation families: `src/CAAnimation.h`, `src/CABasicAnimation.h`, `src/CAPathAnimation.h`
 - Driver and storage: `src/CAAnimator.h`, `src/CAAnimationGroup.h`, `src/CAAnimationSequence.h`, `src/CAAnimationStorage.h`
 - Implicit animation path: `src/CATransaction.h`, `src/CAImplicitlyAnimatableObject.h`

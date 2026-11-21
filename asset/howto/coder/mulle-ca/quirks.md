@@ -3,7 +3,7 @@
 
 ## Cross-cutting behavior
 
-- MulleCA mutates the real object or layer. Do not reason in Apple presentation-layer terms; the animated value persists when the animation ends (`README.md`, `asset/dox/TOC.md`).
+- MulleCA mutates the real object or layer. Do not reason in Apple presentation-layer terms; the animated value persists when the animation ends (`README.md`, `asset/dox/api/toc/index.md`).
 - `autoreverses` does **not** double the effective duration here. A reverse pass only happens once `repeatCount > 1` (`src/CAAnimation.h`, `src/CABasicAnimation.h`).
 - `repeatCount <= 0.0` is corrected to `1.0` at creation time — zero repeats is treated as "play once" (`src/CAAnimation.h`).
 - The animation delegate is **not retained** (`src/CAAnimation.h`). Keep the delegate owner alive yourself.

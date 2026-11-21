@@ -17,7 +17,7 @@ mulle-sde code search CALayer
 
 ## Local references
 
-- Overview: `README.md`, `asset/dox/TOC.md`
+- Overview: `README.md`, `asset/dox/api/toc/index.md`
 - Animation protocol and lifecycle: `src/CAAnimation.h`
 - Explicit animation core: `src/CABasicAnimation.h`, `src/CAPathAnimation.h`, `src/CAAnimator.h`
 - Composition and storage: `src/CAAnimationGroup.h`, `src/CAAnimationSequence.h`, `src/CAAnimationStorage.h`

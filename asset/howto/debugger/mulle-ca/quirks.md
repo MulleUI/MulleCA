@@ -3,7 +3,7 @@
 
 ## Cross-cutting behavior
 
-- MulleCA mutates the real object or layer, so final animated values persist (`README.md`, `asset/dox/TOC.md`).
+- MulleCA mutates the real object or layer, so final animated values persist (`README.md`, `asset/dox/api/toc/index.md`).
 - `CAAnimation` delegates are not retained; dangling delegates are an easy false lead during debugging (`src/CAAnimation.h`).
 - `-interrupt`, `-finish`, `-cancel`, and `-reset` do different things: current value, end value, start value, and timing reset without rewriting the object (`src/CAAnimation.h`).
 - `CAAnimationReverses` does not behave like Apple Core Animation here. Reverse motion only happens once `repeatCount > 1`, and `repeatCount <= 0.0` is corrected to `1.0` (`src/CAAnimation.h`, `src/CABasicAnimation.h`).
