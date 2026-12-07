@@ -221,7 +221,9 @@ static void CAPathAnimationSetInterpolated1D( CABasicAnimation *self,
       break;
 
    default:
-      abort();
+      assert( 0 && "unknown CAPathAnimationValueType");
+      MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+         "unknown CAPathAnimationValueType");
    }
 
    mulle_metaabi_call( mulle_metaabi_void, object, self->_property->setter, value);
@@ -275,7 +277,9 @@ static void CAPathAnimationSetInterpolated1DAdditive(CABasicAnimation *self,
       break;
 
    default:
-      abort();
+      assert( 0 && "unknown CAPathAnimationValueType");
+      MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+         "unknown CAPathAnimationValueType");
       break;
    }
 
@@ -329,7 +333,9 @@ static void CAPathAnimationSetInterpolated2D(CABasicAnimation *self,
       break;
 
    default:
-      abort();
+      assert( 0 && "unknown CAPathAnimationValueType");
+      MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+         "unknown CAPathAnimationValueType");
    }
 
    mulle_metaabi_call( mulle_metaabi_void, object, self->_property->setter, value);
@@ -452,7 +458,9 @@ static void CAPathAnimationSetInterpolated4D( CABasicAnimation *self,
       break;
 
       default:
-         abort();
+         assert( 0 && "unknown CAPathAnimationValueType");
+         MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+            "unknown CAPathAnimationValueType");
    }
 
    mulle_metaabi_call( mulle_metaabi_void, object, self->_property->setter, value);
@@ -500,7 +508,9 @@ static void   CAPathAnimationSetInterpolated4DAdditive(CABasicAnimation *self,
       break;
 
    default:
-      abort();
+      assert( 0 && "unknown CAPathAnimationValueType");
+      MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+         "unknown CAPathAnimationValueType");
    }
 
    mulle_metaabi_call( &value, object, self->_property->getter, object);

@@ -575,7 +575,8 @@ struct CABasicAnimationTypeDefinition *
       if( p->type == type)
          return( p);
 
-   abort();
+   MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+      "unknown CABasicAnimation value type");
 }
 
 
@@ -591,7 +592,8 @@ struct CABasicAnimationTypeDefinition *
 void   CABasicAnimationTypeDefinitionRegister( struct CABasicAnimationTypeDefinition *p)
 {
    if( n_extensions >= S_EXTENSIONS)
-      abort();
+      MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+         "too many CABasicAnimation type extensions registered");
 
    assert( p);
    assert( p->type > CAAnimationValueTypeLastBuiltIn);
@@ -653,8 +655,9 @@ static const struct CABasicAnimationOptions
 
 static void   CABasicAnimationAbort( CABasicAnimation *self, id object, double x)
 {
-   mulle_fprintf( stderr, "This kind of interpolation is not supported on %ld\n", self->_valueType);
-   abort();
+   MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+      "this kind of interpolation is not supported on %ld",
+      (long) self->_valueType);
 }
 
 

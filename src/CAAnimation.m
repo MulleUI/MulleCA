@@ -312,7 +312,8 @@ static inline void   resetAnimation( CAAnimation *self)
 
 - (id) mutableCopy
 {
-   abort();
+   MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+      "CAAnimation does not support -mutableCopy");
 //   CAAnimation  *clone;
 //
 //   clone = NSCopyObject( self, 0, NULL);

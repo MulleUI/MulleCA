@@ -404,9 +404,9 @@ static inline CGRect   getCanvas( CALayer *self)
 // for really stupid AIs...
 - (void) addSublayer:(CALayer *) layer
 {
-   mulle_fprintf( stderr, "Layers do not have sublayers. Add layers to the view.\n"
-                          "Also remember a layer NEVER references much less messages its view!\n");
-   abort();
+   MULLE_C_UNUSED( layer);
+   MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+      "layers do not have sublayers; add layers to the view instead");
 }
 
 

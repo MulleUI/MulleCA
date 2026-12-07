@@ -1,5 +1,7 @@
 # MulleCA
 
+Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
+
 #### Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
 
 MulleCA is used to stuff values into properties over a desired timespan.
@@ -92,7 +94,7 @@ passing `0.0` keeps the values continuous.
 
 ## Build the demo
 
-The `demo/` folder is a [mulle-sde](//github.com/mulle-sde) project:
+The `demo/` folder is a [mulle-sde](https://mulle-sde.github.io/) project:
 
 ``` sh
 cd demo
@@ -110,59 +112,26 @@ mulle-sde craft
 
 ## Add
 
-
-
-
-
-### Add MulleCA as a cmake subproject
-
-In your code include its header:
-
-``` c
-#include <MulleCA/MulleCA.h>
-```
-
-Add MulleCA and its dependencies to your `CMakeLists.txt` with
-[FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
-
-``` cmake
-include( FetchContent)
-
-include_directories( SYSTEM "${CMAKE_BINARY_DIR}/include")
-
-set( MULLEUIBASE_TAG "master" CACHE STRING "branch or tag to fetch MulleUIBase from")
-
-FetchContent_Declare( MULLEUIBASE
-   GIT_REPOSITORY https://github.com/MulleUI/MulleUIBase.git
-   GIT_TAG        "${MULLEUIBASE_TAG}")
-FetchContent_MakeAvailable( MULLEUIBASE)
-
-set( MULLE__OBJC__TOOLS_TAG "master" CACHE STRING "branch or tag to fetch mulle-objc-tools from")
-
-FetchContent_Declare( MULLE__OBJC__TOOLS
-   GIT_REPOSITORY https://github.com/mulle-objc/mulle-objc-tools.git
-   GIT_TAG        "${MULLE__OBJC__TOOLS_TAG}")
-FetchContent_MakeAvailable( MULLE__OBJC__TOOLS)
-
-set( MULLECA_TAG "master" CACHE STRING "branch or tag to fetch MulleCA from")
-
-FetchContent_Declare( MULLECA
-   GIT_REPOSITORY https://github.com/MulleUI/MulleCA.git
-   GIT_TAG        "${MULLECA_TAG}")
-FetchContent_MakeAvailable( MULLECA)
-
-target_link_libraries( ${PROJECT_NAME} PUBLIC MulleCA)
-```
-
-Or add to your mulle-sde project with:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleCA to your project:
 
 ``` sh
 mulle-sde add github:MulleUI/MulleCA
 ```
 
+To only add the sources of MulleCA with dependency
+sources use [clib](https://github.com/clibs/clib):
+
+
+``` sh
+clib install --out src/MulleUI MulleUI/MulleCA
+```
+
+Add `-isystem src/MulleUI` to your `CFLAGS` and compile all the sources that were downloaded with your project.
+
+
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleCA and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleCA and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \

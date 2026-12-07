@@ -73,7 +73,8 @@ struct CAAnimationPropertyDefinition
 void  CAAnimationPropertyDefinitionRegister( struct CAAnimationPropertyDefinition *p)
 {
    if( n_extensions >= 8)
-      abort();
+      MulleObjCThrowInternalInconsistencyExceptionUTF8String(
+         "too many CAAnimation property extensions registered");
 
    assert( p);
    assert( p->matchRuntimeStructName);
