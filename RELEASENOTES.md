@@ -2,6 +2,10 @@
 
 
 
+
+
+
+
 * README now shows how to consume MulleCA with FetchContent, including the full dependency set and the ``target_link_libraries(` ... MulleCA)` step
 * integration via `mulle-sde add github:MulleUI/MulleCA` is kept as the alternative
 * the old clib-based source installation instructions were dropped
